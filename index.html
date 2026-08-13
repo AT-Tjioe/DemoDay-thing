@@ -1,0 +1,130 @@
+<title>CampusCart</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+
+<!-- HEADER -->
+<header class="app-header">
+    <div class="logo">
+        <i class="fa-solid fa-graduation-cap"></i>
+        <span>Campus<span>Cart</span></span>
+    </div>
+    <button id="add-btn" class="icon-btn">
+        <img src="https://pngimg.com/uploads/shopping_cart/shopping_cart_PNG70.png">
+        <i class="fa-solid fa-plus"></i>
+    </button>
+</header>
+
+<!-- SEARCH -->
+<section class="controls-section">
+    <div class="search-bar">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input id="search-input" type="text" placeholder="Search textbooks, swipes, furniture...">
+    </div>
+
+    <div class="category-tabs">
+        <button class="tab active" data-category="all">All</button>
+        <button class="tab" data-category="textbooks"><i class="fa-solid fa-book"></i> Books</button>
+        <button class="tab" data-category="swipes"><i class="fa-solid fa-utensils"></i> Swipes</button>
+        <button class="tab" data-category="furniture"><i class="fa-solid fa-couch"></i> Dorm</button>
+    </div>
+</section>
+
+<!-- MARKETPLACE -->
+<main id="marketplace" class="feed-container">
+    <div id="marketplace-feed" class="feed-grid"></div>
+</main>
+
+<!-- CHAT -->
+<section id="chat-area" class="chat-area">
+    <div class="chat-header">
+        <button id="back-to-feed" class="back-btn">
+            <i class="fa-solid fa-arrow-left"></i>
+        </button>
+        <div>
+            <h2>Campus Chat</h2>
+            <p>CampusCart Messages</p>
+        </div>
+    </div>
+
+    <div id="chat-messages" class="chat-messages">
+        <div id="empty-chat" class="chat-empty">
+            <i class="fa-solid fa-comments"></i>
+            <p>No messages yet</p>
+        </div>
+    </div>
+
+    <div class="chat-input-area">
+        <input id="chat-input" type="text" placeholder="Type a message...">
+        <button id="send-message" type="button">
+            <i class="fa-solid fa-paper-plane"></i>
+        </button>
+    </div>
+</section>
+
+<!-- BOTTOM NAV -->
+<nav class="bottom-nav">
+    <button id="home-btn" class="nav-item active">
+        <i class="fa-solid fa-house"></i>
+        <span>Home</span>
+    </button>
+
+    <button id="chat-btn" class="nav-item">
+        <i class="fa-solid fa-comment"></i>
+        <span>Chats</span>
+    </button>
+
+    <button class="nav-item">
+        <i class="fa-solid fa-bell"></i>
+        <span>Alerts</span>
+    </button>
+
+    <button class="nav-item">
+        <i class="fa-solid fa-user"></i>
+        <span>Profile</span>
+    </button>
+</nav>
+
+<!-- LISTING MODAL -->
+<div id="listing-modal" class="modal">
+    <div class="modal-content">
+        <div class="modal-header">
+            <h3>List New Item</h3>
+            <button id="close-modal" class="close-btn">&times;</button>
+        </div>
+
+        <form id="listing-form">
+            <div class="form-group">
+                <label for="item-title">Title</label>
+                <input id="item-title" type="text" required placeholder="e.g., Biology 101 Textbook">
+            </div>
+
+            <div class="form-group">
+                <label for="item-category">Category</label>
+                <select id="item-category">
+                    <option value="textbooks">Textbooks</option>
+                    <option value="swipes">Meal Swipes</option>
+                    <option value="furniture">Dorm Furniture</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="item-price">Price ($)</label>
+                <input id="item-price" type="number" min="0" step="0.01" required placeholder="0.00">
+            </div>
+
+            <div class="form-group">
+                <label for="item-image">Image Icon</label>
+                <select id="item-image">
+                    <option value="fa-book">Book Icon</option>
+                    <option value="fa-utensils">Food Icon</option>
+                    <option value="fa-couch">Furniture Icon</option>
+                </select>
+            </div>
+
+            <button type="submit" class="submit-btn">Post to Campus Network</button>
+        </form>
+    </div>
+</div>
+
+<script src="script.js"></script>
